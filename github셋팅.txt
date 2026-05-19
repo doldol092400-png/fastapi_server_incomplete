@@ -1,0 +1,2 @@
+git config --global user.name "doldol092400-png"
+git config --global user.email "doldol092400@gmail.com"
